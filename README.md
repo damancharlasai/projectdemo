@@ -1,3 +1,8 @@
 # projectdemo
 
 Adding the data into  the project and making very best for folling things  and very good in thinking
+
+
+After downloading, installing, and running Jenkins using one of the procedures above (except when installing with the Jenkins Operator), the post-installation setup wizard begins.
+
+The setup wizard takes you through a few quick one-time steps to unlock Jenkins, customize it with plugins, and create the first administrator user through which you can continue accessing Jenkins.
